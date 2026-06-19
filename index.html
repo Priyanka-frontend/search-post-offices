@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Searching Post Offices</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="landing-page">
+      <div class="left-panel">
+        <h2>Post Office Application</h2>
+        <p>
+          This Application Allows you to extract information about yourself
+          based on your IP Address.
+        </p>
+        <img src="img 1.png" alt="illustration" style="width: 300px;"/>
+      </div>
+
+      <div class="right-panel">
+        <h3>Your Current IP Address is : <span id="ip-address"></span></h3>
+        <button id="get-started-btn">Get Started</button>
+      </div>
+    </section>
+
+    <section id="details-page" style="display: none">
+      <div id="user-details"></div>
+
+      <div id="map-container"></div>
+
+      <div id="more-info"></div>
+
+      <h2>Post Offices Near You</h2>
+
+      <input type="text" id="search" placeholder="Search By Name" />
+
+      <div id="post-office-container"></div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+#post-office-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #57578f;
+  padding: 20px;
+  border-radius: 6px;
+  color: white;
+}
+
+#search {
+  width: 95vw;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+#map {
+  margin: 20px 0;
+}
